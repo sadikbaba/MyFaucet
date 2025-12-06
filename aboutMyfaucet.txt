@@ -1,0 +1,12 @@
+My faucet is a dapp that give you full chance to make something like aidrop, to give to the people, and if you want you withdraw what you depoist all,
+
+
+my faucet give has renouce, and transfer ownership,
+
+my faucet has paused bottun in cased you depoist over amount to do giveaway, you paused it and withdraw your fund before,
+those that has its contract to start intracting with it,
+
+
+my faucet its not auditited
+
+my faucet is open source.
